@@ -1,5 +1,5 @@
 [tools]
-rust = "1.100.0"
+rust = "1.100.1"
 hk = { version = "2.14.0", workflow = "release.yml" }
 oxfmt = "0.75.0"
 jactionlint = "v2.6.0"
